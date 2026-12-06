@@ -1,0 +1,46 @@
+[
+ [
+  {
+   "date_occurred": "2025/10/14",
+   "date_approved": "2025/10/14",
+   "reason": "擔任班長認真負責",
+   "action": "嘉獎貳次",
+   "date_revoked": null,
+   "year": "1141"
+  },
+  {
+   "date_occurred": "2026/03/19",
+   "date_approved": "2026/03/19",
+   "reason": "整潔競賽第3週優勝",
+   "action": "嘉獎乙次",
+   "date_revoked": null,
+   "year": "1142"
+  },
+  {
+   "date_occurred": "2026/06/16",
+   "date_approved": "2026/06/16",
+   "reason": "協助校慶活動攝影工作",
+   "action": "小功乙次",
+   "date_revoked": null,
+   "year": "1142"
+  },
+  {
+   "date_occurred": "2026/10/22",
+   "date_approved": "2026/10/22",
+   "reason": "擔任解剖生理學小老師",
+   "action": "嘉獎貳次",
+   "date_revoked": null,
+   "year": "1151"
+  }
+ ],
+ [
+  {
+   "date_occurred": "2025/12/09",
+   "date_approved": "2025/12/09",
+   "reason": "上課使用手機屢勸不聽",
+   "action": "警告乙次",
+   "date_revoked": "2026/01/12",
+   "year": "1141"
+  }
+ ]
+]

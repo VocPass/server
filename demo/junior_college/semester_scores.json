@@ -1,0 +1,347 @@
+{
+ "1": {
+  "student_info": "Demo",
+  "subject_scores": [
+   {
+    "subject": "國文",
+    "first_semester": {
+     "type": "必修",
+     "credits": "2",
+     "score": "94"
+    },
+    "second_semester": {
+     "type": "必修",
+     "credits": "2",
+     "score": "71"
+    },
+    "annual_score": "82.5"
+   },
+   {
+    "subject": "英文",
+    "first_semester": {
+     "type": "必修",
+     "credits": "2",
+     "score": "77"
+    },
+    "second_semester": {
+     "type": "必修",
+     "credits": "2",
+     "score": "88"
+    },
+    "annual_score": "82.5"
+   },
+   {
+    "subject": "數學",
+    "first_semester": {
+     "type": "必修",
+     "credits": "2",
+     "score": "56"
+    },
+    "second_semester": {
+     "type": "必修",
+     "credits": "2",
+     "score": "84"
+    },
+    "annual_score": "70"
+   },
+   {
+    "subject": "護理概論",
+    "first_semester": {
+     "type": "必修",
+     "credits": "2",
+     "score": "70"
+    },
+    "second_semester": {
+     "type": "必修",
+     "credits": "",
+     "score": ""
+    },
+    "annual_score": "70"
+   },
+   {
+    "subject": "健康與護理",
+    "first_semester": {
+     "type": "必修",
+     "credits": "",
+     "score": ""
+    },
+    "second_semester": {
+     "type": "必修",
+     "credits": "2",
+     "score": "58"
+    },
+    "annual_score": "58"
+   },
+   {
+    "subject": "體育",
+    "first_semester": {
+     "type": "必修",
+     "credits": "1",
+     "score": "65"
+    },
+    "second_semester": {
+     "type": "必修",
+     "credits": "1",
+     "score": "62"
+    },
+    "annual_score": "63.5"
+   }
+  ],
+  "total_scores": {
+   "學期成績": {
+    "first_semester": "73.2",
+    "second_semester": "73.8",
+    "annual": "73.5"
+   },
+   "操行成績": {
+    "first_semester": "88",
+    "second_semester": "90",
+    "annual": "89"
+   },
+   "實得學分": {
+    "first_semester": "9",
+    "second_semester": "9",
+    "annual": ""
+   },
+   "學期名次": {
+    "first_semester": "16",
+    "second_semester": "20",
+    "annual": ""
+   }
+  },
+  "daily_performance": {
+   "first_semester": {},
+   "second_semester": {}
+  }
+ },
+ "2": {
+  "student_info": "Demo",
+  "subject_scores": [
+   {
+    "subject": "國文",
+    "first_semester": {
+     "type": "必修",
+     "credits": "2",
+     "score": "70"
+    },
+    "second_semester": {
+     "type": "必修",
+     "credits": "2",
+     "score": "79"
+    },
+    "annual_score": "74.5"
+   },
+   {
+    "subject": "英文",
+    "first_semester": {
+     "type": "必修",
+     "credits": "2",
+     "score": "89"
+    },
+    "second_semester": {
+     "type": "必修",
+     "credits": "2",
+     "score": "61"
+    },
+    "annual_score": "75"
+   },
+   {
+    "subject": "生物",
+    "first_semester": {
+     "type": "必修",
+     "credits": "2",
+     "score": "91"
+    },
+    "second_semester": {
+     "type": "必修",
+     "credits": "2",
+     "score": "70"
+    },
+    "annual_score": "80.5"
+   },
+   {
+    "subject": "化學",
+    "first_semester": {
+     "type": "必修",
+     "credits": "2",
+     "score": "55"
+    },
+    "second_semester": {
+     "type": "必修",
+     "credits": "2",
+     "score": "68"
+    },
+    "annual_score": "61.5"
+   },
+   {
+    "subject": "心理學",
+    "first_semester": {
+     "type": "選修",
+     "credits": "2",
+     "score": "81"
+    },
+    "second_semester": {
+     "type": "選修",
+     "credits": "",
+     "score": ""
+    },
+    "annual_score": "81"
+   },
+   {
+    "subject": "體育",
+    "first_semester": {
+     "type": "必修",
+     "credits": "1",
+     "score": "72"
+    },
+    "second_semester": {
+     "type": "必修",
+     "credits": "1",
+     "score": "66"
+    },
+    "annual_score": "69"
+   }
+  ],
+  "total_scores": {
+   "學期成績": {
+    "first_semester": "76.7",
+    "second_semester": "69.1",
+    "annual": "72.9"
+   },
+   "操行成績": {
+    "first_semester": "88",
+    "second_semester": "90",
+    "annual": "89"
+   },
+   "實得學分": {
+    "first_semester": "11",
+    "second_semester": "9",
+    "annual": ""
+   },
+   "學期名次": {
+    "first_semester": "29",
+    "second_semester": "17",
+    "annual": ""
+   }
+  },
+  "daily_performance": {
+   "first_semester": {},
+   "second_semester": {}
+  }
+ },
+ "3": {
+  "student_info": "Demo",
+  "subject_scores": [
+   {
+    "subject": "國文",
+    "first_semester": {
+     "type": "必修",
+     "credits": "2",
+     "score": "65"
+    },
+    "second_semester": {
+     "type": "必修",
+     "credits": "2",
+     "score": "59"
+    },
+    "annual_score": "62"
+   },
+   {
+    "subject": "英文",
+    "first_semester": {
+     "type": "必修",
+     "credits": "2",
+     "score": "63"
+    },
+    "second_semester": {
+     "type": "必修",
+     "credits": "2",
+     "score": "94"
+    },
+    "annual_score": "78.5"
+   },
+   {
+    "subject": "解剖生理學",
+    "first_semester": {
+     "type": "必修",
+     "credits": "3",
+     "score": "94"
+    },
+    "second_semester": {
+     "type": "必修",
+     "credits": "3",
+     "score": "83"
+    },
+    "annual_score": "88.5"
+   },
+   {
+    "subject": "基本護理學",
+    "first_semester": {
+     "type": "必修",
+     "credits": "3",
+     "score": "63"
+    },
+    "second_semester": {
+     "type": "必修",
+     "credits": "3",
+     "score": "63"
+    },
+    "annual_score": "63"
+   },
+   {
+    "subject": "微生物學",
+    "first_semester": {
+     "type": "必修",
+     "credits": "2",
+     "score": "55"
+    },
+    "second_semester": {
+     "type": "必修",
+     "credits": "",
+     "score": ""
+    },
+    "annual_score": "55"
+   },
+   {
+    "subject": "體育",
+    "first_semester": {
+     "type": "必修",
+     "credits": "1",
+     "score": "55"
+    },
+    "second_semester": {
+     "type": "必修",
+     "credits": "1",
+     "score": "68"
+    },
+    "annual_score": "61.5"
+   }
+  ],
+  "total_scores": {
+   "學期成績": {
+    "first_semester": "68.6",
+    "second_semester": "73.8",
+    "annual": "71.2"
+   },
+   "操行成績": {
+    "first_semester": "88",
+    "second_semester": "90",
+    "annual": "89"
+   },
+   "實得學分": {
+    "first_semester": "13",
+    "second_semester": "11",
+    "annual": ""
+   },
+   "學期名次": {
+    "first_semester": "29",
+    "second_semester": "11",
+    "annual": ""
+   }
+  },
+  "daily_performance": {
+   "first_semester": {},
+   "second_semester": {}
+  }
+ }
+}

@@ -14,6 +14,15 @@
 | `康寧大學(五專部)` | v14 | junior_college | 康寧大學學生資訊服務系統（ASP.NET） |
 | `樹人醫專` | v15 | junior_college | 漢龍資訊 ASP.NET MVC 校務系統 |
 
+## 五專展示學校
+
+`Cool College`（vision `demo5`，`type: junior_college`）對應 `/api/demo5/*`，固定回傳 `demo/junior_college/` 的資料，用來測試 App 的五專顯示：
+
+- 展示學生為護理科三年級：`semester_scores` 的 `semester=1～3` 有資料，4、5 回 404（尚無資料）。
+- `exam_menu` 有三次期中考，`exam_results` 用 GET 並帶 `exam`（選單的 url，例如 `115:1:1`），與 v10～v15 相同。
+- 課表含早自習（`早`）、午休（`午`）、星期六的節次，缺曠含 `早` 節次與 `生理` 假別。
+- 模擬登入與 demo 相同：`GET /api/demo5/login` 顯示登入頁，送出後回傳 `done` 與 `sessionid` cookie。
+
 ## v11 天方科技 JSP 版
 
 大專常見的 `ag_pro/ak_pro` skyweb（台北市立大學、臺北城市科大也是同一家族，尚未上線）。伺服器狀態綁在 `JSESSIONID`，閒置數分鐘即失效。

@@ -1,0 +1,107 @@
+[
+ {
+  "academic_term": "上",
+  "date": "2025/11/18",
+  "weekday": "二",
+  "period": "早",
+  "cell": "遲"
+ },
+ {
+  "academic_term": "上",
+  "date": "2025/11/26",
+  "weekday": "三",
+  "period": "5",
+  "cell": "公"
+ },
+ {
+  "academic_term": "上",
+  "date": "2025/11/26",
+  "weekday": "三",
+  "period": "6",
+  "cell": "公"
+ },
+ {
+  "academic_term": "下",
+  "date": "2026/03/17",
+  "weekday": "二",
+  "period": "1",
+  "cell": "病"
+ },
+ {
+  "academic_term": "下",
+  "date": "2026/03/17",
+  "weekday": "二",
+  "period": "2",
+  "cell": "病"
+ },
+ {
+  "academic_term": "下",
+  "date": "2026/03/17",
+  "weekday": "二",
+  "period": "3",
+  "cell": "病"
+ },
+ {
+  "academic_term": "下",
+  "date": "2026/03/17",
+  "weekday": "二",
+  "period": "4",
+  "cell": "病"
+ },
+ {
+  "academic_term": "下",
+  "date": "2026/05/08",
+  "weekday": "五",
+  "period": "3",
+  "cell": "事"
+ },
+ {
+  "academic_term": "下",
+  "date": "2026/05/08",
+  "weekday": "五",
+  "period": "4",
+  "cell": "事"
+ },
+ {
+  "academic_term": "上",
+  "date": "2026/10/01",
+  "weekday": "四",
+  "period": "5",
+  "cell": "生理"
+ },
+ {
+  "academic_term": "上",
+  "date": "2026/10/01",
+  "weekday": "四",
+  "period": "6",
+  "cell": "生理"
+ },
+ {
+  "academic_term": "上",
+  "date": "2026/10/01",
+  "weekday": "四",
+  "period": "7",
+  "cell": "生理"
+ },
+ {
+  "academic_term": "上",
+  "date": "2026/10/02",
+  "weekday": "五",
+  "period": "早",
+  "cell": "曠"
+ },
+ {
+  "academic_term": "上",
+  "date": "2026/11/24",
+  "weekday": "二",
+  "period": "9",
+  "cell": "公"
+ },
+ {
+  "academic_term": "上",
+  "date": "2026/11/24",
+  "weekday": "二",
+  "period": "10",
+  "cell": "公"
+ }
+]

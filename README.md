@@ -22,6 +22,7 @@
 ├── routers/
 │   ├── v1api.py … v15api.py    # 各校務系統解析端點（v11 起見 docs/junior-college.md）
 │   ├── demoapi.py              # 展示用端點
+│   ├── demo5api.py             # 五專展示用端點（Cool College）
 │   ├── auth.py / user.py       # 登入頁面與使用者 API
 │   ├── vocpass.py              # 共用 API、課表分享、公告與檢舉
 │   ├── forum.py                # 論壇
@@ -41,7 +42,7 @@
 │   ├── logger.py / metrics.py  # 日誌與監控指標
 │   └── page_templates.py       # 網頁模板與 SEO 設定
 ├── templates/                  # Jinja2 頁面與共用片段
-├── demo/                       # 展示用 JSON
+├── demo/                       # 展示用 JSON（junior_college/ 為五專展示資料）
 ├── docs/                       # 各版本串接說明
 ├── tests/                      # 解析器離線測試（合成資料）
 ├── tools/                      # 各版本輔助腳本

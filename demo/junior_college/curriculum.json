@@ -1,0 +1,215 @@
+{
+ "解剖生理學": {
+  "count": 3,
+  "schedule": [
+   {
+    "weekday": "一",
+    "period": "一",
+    "start": "08:10",
+    "end": "09:00",
+    "teacher": "林老師",
+    "room": "C501"
+   },
+   {
+    "weekday": "一",
+    "period": "二",
+    "start": "09:10",
+    "end": "10:00",
+    "teacher": "林老師",
+    "room": "C501"
+   },
+   {
+    "weekday": "三",
+    "period": "三",
+    "start": "10:10",
+    "end": "11:00",
+    "teacher": "林老師",
+    "room": "C501"
+   }
+  ]
+ },
+ "基本護理學": {
+  "count": 4,
+  "schedule": [
+   {
+    "weekday": "二",
+    "period": "一",
+    "start": "08:10",
+    "end": "09:00",
+    "teacher": "陳老師",
+    "room": "護理教室"
+   },
+   {
+    "weekday": "二",
+    "period": "二",
+    "start": "09:10",
+    "end": "10:00",
+    "teacher": "陳老師",
+    "room": "護理教室"
+   },
+   {
+    "weekday": "四",
+    "period": "五",
+    "start": "13:10",
+    "end": "14:00",
+    "teacher": "陳老師",
+    "room": "護理教室"
+   },
+   {
+    "weekday": "四",
+    "period": "六",
+    "start": "14:10",
+    "end": "15:00",
+    "teacher": "陳老師",
+    "room": "護理教室"
+   }
+  ]
+ },
+ "國文(五)": {
+  "count": 2,
+  "schedule": [
+   {
+    "weekday": "一",
+    "period": "三",
+    "start": "10:10",
+    "end": "11:00",
+    "teacher": "王老師",
+    "room": "C501"
+   },
+   {
+    "weekday": "一",
+    "period": "四",
+    "start": "11:10",
+    "end": "12:00",
+    "teacher": "王老師",
+    "room": "C501"
+   }
+  ]
+ },
+ "英文(五)": {
+  "count": 2,
+  "schedule": [
+   {
+    "weekday": "三",
+    "period": "一",
+    "start": "08:10",
+    "end": "09:00",
+    "teacher": "張老師",
+    "room": "C501"
+   },
+   {
+    "weekday": "三",
+    "period": "二",
+    "start": "09:10",
+    "end": "10:00",
+    "teacher": "張老師",
+    "room": "C501"
+   }
+  ]
+ },
+ "微生物學": {
+  "count": 2,
+  "schedule": [
+   {
+    "weekday": "五",
+    "period": "三",
+    "start": "10:10",
+    "end": "11:00",
+    "teacher": "李老師",
+    "room": "C502"
+   },
+   {
+    "weekday": "五",
+    "period": "四",
+    "start": "11:10",
+    "end": "12:00",
+    "teacher": "李老師",
+    "room": "C502"
+   }
+  ]
+ },
+ "體育(五)": {
+  "count": 2,
+  "schedule": [
+   {
+    "weekday": "二",
+    "period": "五",
+    "start": "13:10",
+    "end": "14:00",
+    "teacher": "黃老師",
+    "room": "體育館"
+   },
+   {
+    "weekday": "二",
+    "period": "六",
+    "start": "14:10",
+    "end": "15:00",
+    "teacher": "黃老師",
+    "room": "體育館"
+   }
+  ]
+ },
+ "班會": {
+  "count": 1,
+  "schedule": [
+   {
+    "weekday": "五",
+    "period": "七",
+    "start": "15:10",
+    "end": "16:00",
+    "teacher": "林老師",
+    "room": "C501"
+   }
+  ]
+ },
+ "自主學習": {
+  "count": 2,
+  "schedule": [
+   {
+    "weekday": "一",
+    "period": "早",
+    "teacher": "林老師",
+    "room": "C501"
+   },
+   {
+    "weekday": "三",
+    "period": "早",
+    "teacher": "林老師",
+    "room": "C501"
+   }
+  ]
+ },
+ "社團活動": {
+  "count": 1,
+  "schedule": [
+   {
+    "weekday": "四",
+    "period": "午",
+    "start": "12:10",
+    "end": "12:50",
+    "room": "活動中心"
+   }
+  ]
+ },
+ "護理技能檢定輔導": {
+  "count": 2,
+  "schedule": [
+   {
+    "weekday": "六",
+    "period": "一",
+    "start": "08:10",
+    "end": "09:00",
+    "teacher": "陳老師",
+    "room": "護理教室"
+   },
+   {
+    "weekday": "六",
+    "period": "二",
+    "start": "09:10",
+    "end": "10:00",
+    "teacher": "陳老師",
+    "room": "護理教室"
+   }
+  ]
+ }
+}

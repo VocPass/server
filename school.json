@@ -35,6 +35,43 @@
             "curriculum": "/demo"
         }
     },
+    "Cool College": {
+        "vision": "demo5",
+        "app": 1.0,
+        "beta": false,
+        "type": "junior_college",
+        "api": "https://vocpass.com",
+        "url": {
+            "index": "/api/demo5",
+            "login": "/api/demo5/login",
+            "logined": "/api/demo5/login",
+            "root": "/"
+        },
+        "login": {
+            "username": {
+                "id": "username"
+            },
+            "password": {
+                "id": "password"
+            },
+            "captcha": {},
+            "captchaImage": {},
+            "button": {
+                "class": "login-btn"
+            },
+            "successKeywords": [
+                "done"
+            ]
+        },
+        "route": {
+            "merit_demerit": "/demo5",
+            "attendance": "/demo5",
+            "exam_menu": "/demo5",
+            "exam_results": "/demo5",
+            "semester_scores": "/demo5",
+            "curriculum": "/demo5"
+        }
+    },
     "鶯歌工商": {
         "vision": "v1",
         "app": 1.0,
