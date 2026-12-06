@@ -21754,5 +21754,191 @@
             "semester_scores": "/StuScoreQuery/StuScoreQuery",
             "curriculum": "#"
         }
+    },
+    "育英醫專": {
+        "vision": "v11",
+        "app": 1.0,
+        "beta": false,
+        "type": "junior_college",
+        "school_full_name": "育英醫護管理專科學校",
+        "api": "https://skyweb1.yuhing.edu.tw/yuhing",
+        "url": {
+            "login": "/",
+            "logined": "/f_left.jsp",
+            "root": "/"
+        },
+        "login": {
+            "username": {
+                "name": "uid"
+            },
+            "password": {
+                "name": "pwd"
+            },
+            "captcha": {},
+            "captchaImage": {},
+            "button": {
+                "id": "chk"
+            },
+            "successKeywords": [
+                "AK010"
+            ]
+        },
+        "route": {
+            "entry": "/fnc.jsp",
+            "merit_demerit": "/ak_pro/ak010.jsp",
+            "attendance": "/ak_pro/ak002_01.jsp",
+            "exam_menu": "#",
+            "exam_results": "#",
+            "semester_scores": "#",
+            "curriculum": "/ag_pro/ag222.jsp"
+        }
+    },
+    "新興高中(桃園)": {
+        "vision": "v12",
+        "app": 1.0,
+        "beta": false,
+        "school_full_name": "新興學校財團法人桃園市新興高級中等學校",
+        "api": "https://asp2019-01.hshs.tyc.edu.tw",
+        "url": {
+            "login": "/sh-sh/pwd.asp",
+            "logined": "/sh-sh/stumenu.asp",
+            "root": "/sh-sh/"
+        },
+        "login": {
+            "username": {
+                "name": "pID"
+            },
+            "password": {
+                "name": "Pwd"
+            },
+            "captcha": {},
+            "captchaImage": {},
+            "button": {},
+            "successKeywords": [
+                "同學您好"
+            ]
+        },
+        "route": {
+            "merit_demerit": "/sh-sh/StuAwd.asp",
+            "attendance": "/sh-sh/StuAtnd.asp",
+            "exam_menu": "#",
+            "exam_results": "#",
+            "semester_scores": "#",
+            "curriculum": "/sh-sh/StuTmTb.asp"
+        }
+    },
+    "亞東科大": {
+        "vision": "v13",
+        "app": 1.0,
+        "beta": false,
+        "type": "junior_college",
+        "school_full_name": "亞東科技大學",
+        "api": "https://portal.aeust.edu.tw",
+        "url": {
+            "login": "/",
+            "logined": "/?sid=StdProfile&mode=StdBasic&pname=LearningFile_Std",
+            "root": "/"
+        },
+        "login": {
+            "username": {
+                "id": "LoginAccount"
+            },
+            "password": {
+                "id": "LoginPassword"
+            },
+            "captcha": {},
+            "captchaImage": {},
+            "button": {
+                "class": "top_bar_btn_left"
+            },
+            "successKeywords": [
+                "登出"
+            ]
+        },
+        "route": {
+            "merit_demerit": "/?sid=RewardsAndPunishments&mode=main_std",
+            "attendance": "/?sid=StdProfile&mode=StdAbsent&pname=LearningFile_Std",
+            "exam_menu": "/?sid=PrtHistory&mode=SmtrCourseScoreHistory&pname=LearningFile_Std",
+            "exam_results": "/?sid=PrtHistory&mode=SmtrCourseScoreHistory&pname=LearningFile_Std",
+            "semester_scores": "/?sid=PrtHistory&mode=SmtrCourseScoreHistory&pname=LearningFile_Std",
+            "curriculum": "/?sid=StdProfile&mode=StdCosTable&pname=LearningFile_Std"
+        }
+    },
+    "康寧大學(五專部)": {
+        "vision": "v14",
+        "app": 1.0,
+        "beta": false,
+        "type": "junior_college",
+        "school_full_name": "康寧大學",
+        "api": "https://ec.ukn.edu.tw/Student",
+        "url": {
+            "login": "/Login.aspx",
+            "logined": "/MainMenu.aspx",
+            "root": "/Student/"
+        },
+        "login": {
+            "username": {
+                "id": "txtID"
+            },
+            "password": {
+                "id": "txtPassword"
+            },
+            "captcha": {},
+            "captchaImage": {},
+            "button": {
+                "id": "btnLogin"
+            },
+            "successKeywords": [
+                "SFOLDER"
+            ]
+        },
+        "route": {
+            "menu": "/MainMenu.aspx",
+            "merit_demerit": "/reward_query.aspx",
+            "attendance": "/Absent_Query.aspx",
+            "exam_menu": "/SmtrScore.aspx?m_folder=43",
+            "exam_results": "/SmtrScore.aspx?m_folder=43",
+            "semester_scores": "/SmtrScore.aspx?m_folder=5",
+            "curriculum": "/StudentSchedule.aspx?m_folder=10"
+        }
+    },
+    "樹人醫專": {
+        "vision": "v15",
+        "app": 1.0,
+        "beta": false,
+        "type": "junior_college",
+        "school_full_name": "樹人醫護管理專科學校",
+        "api": "https://sdnews.szmc.edu.tw/szmc_all",
+        "url": {
+            "login": "/Home/Login",
+            "logined": "/eachOnLine",
+            "root": "/szmc_all/"
+        },
+        "login": {
+            "username": {
+                "id": "txtCode"
+            },
+            "password": {
+                "id": "txtID"
+            },
+            "captcha": {},
+            "captchaImage": {},
+            "button": {
+                "class": "btn-primary"
+            },
+            "successKeywords": [
+                "Home/Logout"
+            ]
+        },
+        "route": {
+            "merit_demerit": "/LIF/ABS/ABS_SearchSRPP",
+            "merit_demerit_post": "/LIF/ABS/Abs_SearchSRPP",
+            "attendance": "/LIF/ABS/ABS_SearchSACP",
+            "attendance_post": "/LIF/ABS/Abs_searchSACP",
+            "exam_menu": "/AA/GRD/GRD_GRDQry",
+            "exam_results": "/AA/GRD/GRD_GRDQry",
+            "semester_scores": "/AA/GRD/GRD_GRDQry",
+            "curriculum": "/Aa/sel/sel_0404"
+        }
     }
 }

@@ -337,6 +337,21 @@ async def ping(
         m.SCHOOL_LOGIN_CHECKS_TOTAL.labels(school_name=school_name, result="logged_in").inc()
         return {"code": 200, "message": "Success.", "data": {"logged_in": True}}
 
+    if school.get("vision") == "v14":
+        from routers.v14api import SchoolError, check_login
+
+        try:
+            await check_login(request.cookies, school)
+        except SchoolError as exc:
+            response.status_code = exc.code
+            m.SCHOOL_LOGIN_CHECKS_TOTAL.labels(school_name=school_name, result="not_logged_in").inc()
+            return {"code": exc.code, "message": str(exc),
+                    "data": {"logged_in": False} if exc.code == 403 else None}
+        if user:
+            db.collection("users").update(user.id, {"school": school_name})
+        m.SCHOOL_LOGIN_CHECKS_TOTAL.labels(school_name=school_name, result="logged_in").inc()
+        return {"code": 200, "message": "Success.", "data": {"logged_in": True}}
+
     async with aiohttp.ClientSession(
         cookies=request.cookies, headers=headers
     ) as session:

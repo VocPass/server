@@ -20,7 +20,7 @@
 ├── pocketbase.json             # PocketBase collection 匯出檔
 ├── wallpaper_template.json     # 課表桌布模板資料
 ├── routers/
-│   ├── v1api.py … v10api.py    # 各校務系統解析端點
+│   ├── v1api.py … v15api.py    # 各校務系統解析端點（v11 起見 docs/junior-college.md）
 │   ├── demoapi.py              # 展示用端點
 │   ├── auth.py / user.py       # 登入頁面與使用者 API
 │   ├── vocpass.py              # 共用 API、課表分享、公告與檢舉
@@ -31,7 +31,7 @@
 │   ├── mapfetch.py             # Google Maps HTML 抓取中繼站
 │   └── index.py                # 網站頁面、登入檢查與部署版本
 ├── utils/
-│   ├── v1.py … v10.py          # 各版本資料解析器
+│   ├── v1.py … v15.py          # 各版本資料解析器
 │   ├── http_client.py          # 校務資料 HTTP 請求
 │   ├── esa_client.py           # v10 ESA → HSA 登入與 session 管理
 │   ├── pb.py                   # PocketBase 使用者驗證與資料操作
@@ -42,6 +42,8 @@
 │   └── page_templates.py       # 網頁模板與 SEO 設定
 ├── templates/                  # Jinja2 頁面與共用片段
 ├── demo/                       # 展示用 JSON
+├── docs/                       # 各版本串接說明
+├── tests/                      # 解析器離線測試（合成資料）
 ├── tools/                      # 各版本輔助腳本
 ├── status/                     # Prometheus 設定與 Grafana dashboard
 ├── auto.py                     # 校務系統版本辨識輔助函式
