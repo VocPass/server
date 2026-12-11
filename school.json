@@ -21977,5 +21977,52 @@
             "semester_scores": "/AA/GRD/GRD_GRDQry",
             "curriculum": "/Aa/sel/sel_0404"
         }
+    },
+    "臺中科大": {
+        "vision": "v16",
+        "app": 1.0,
+        "beta": true,
+        "type": "junior_college",
+        "school_full_name": "國立臺中科技大學",
+        "api": "https://eportal.nutc.edu.tw",
+        "url": {
+            "login": "/login.php",
+            "logined": "/nutc_dashboard/",
+            "root": "/"
+        },
+        "login": {
+            "username": {
+                "id": "login_name"
+            },
+            "password": {
+                "id": "password"
+            },
+            "captcha": {
+                "id": "verify_code"
+            },
+            "captchaImage": {
+                "selector": "checkcodeImg",
+                "type": "id"
+            },
+            "button": {
+                "id": "loginBtn"
+            },
+            "successKeywords": [
+                "nutc_dashboard"
+            ]
+        },
+        "route": {
+            "merit_demerit": "/student/discipline/rp_list.aspx",
+            "attendance": "/student/discipline/absence_list.aspx",
+            "exam_menu": "/student/grade/my_grade.aspx",
+            "exam_results": "/student/grade/my_grade.aspx",
+            "semester_scores": "/student/grade/my_hist_grade.aspx",
+            "curriculum": "/student/courses/my_week_time.aspx"
+        },
+        "logined_api": "https://ais.nutc.edu.tw",
+        "cookie": {
+            "redirect": "/redirect2app.php",
+            "app_id": "NUTC_6401"
+        }
     }
 }

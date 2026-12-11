@@ -53,6 +53,15 @@ App 登入帳號為學號（不含 `@mail...`）。課表格子的 id 為 `COSTI
 - 課表表頭原始碼為 `<tr'>`，解析前修正；第 13 節（12:10）輸出為「午」。成績前的 `*` 表示不及格，輸出時移除。
 - 未登入時 302 轉址回登入頁，回 403。
 
+## v16 臺中科大（ePortal → AIS）
+
+- App 在 ePortal（`eportal.nutc.edu.tw/login.php`）登入，傳 ePortal 的 Cookie。伺服器 POST `redirect2app.php`（`action=get_redirect_url`、`app_id=NUTC_6401`）取得一次性轉導網址，GET 進 AIS（`ais.nutc.edu.tw/student/`）後在同一個 session 查詢；落在 `Login.aspx` 或回傳 `error` 非 0 時回 403。`/ping` 走同樣的流程檢查。
+- 只支援日間部（轉導到 `/student/` 以外的系統回 400）。
+- 課表取自 `my_week_time.aspx` 的 `var g_ClsTime`，節次時間依開課代碼第一碼（部別）查 AIS 的 classtime 表。
+- 期中成績只有本學期（`my_grade.aspx` 的期中成績欄），沒有班平均與排名；歷年成績以 `my_hist_grade.aspx` 的學期選單與 `tr.tr_data[data-yysem]` 組成，第一個有資料的學年視為一年級。
+- 缺曠只有本學期，逐節明細在缺曠狀態欄的 `title`。
+- 解析邏輯移植自 [NUTC ST HUB](https://nutcsthub.pages.dev)。目前只以合成資料測試，尚未用真實帳號跑過 vocpass 端點，因此 `beta: true`；ePortal 的 `successKeywords` 也待實機確認。
+
 ## 驗證
 
 2026-12-07 以各申請者提供的帳號在本機登入，只把 cookie 傳給本機 API，確認 `/ping` 與各端點成功、偽造 cookie 回 403。帳號、密碼、cookie 與原始學生頁面不放入版本控制。亞東的測試帳號沒有獎懲紀錄，該解析器只以合成資料驗證。
