@@ -337,8 +337,11 @@ async def ping(
         m.SCHOOL_LOGIN_CHECKS_TOTAL.labels(school_name=school_name, result="logged_in").inc()
         return {"code": 200, "message": "Success.", "data": {"logged_in": True}}
 
-    if school.get("vision") == "v14":
-        from routers.v14api import SchoolError, check_login
+    if school.get("vision") in ("v14", "v16"):
+        if school.get("vision") == "v14":
+            from routers.v14api import SchoolError, check_login
+        else:
+            from routers.v16api import SchoolError, check_login
 
         try:
             await check_login(request.cookies, school)
