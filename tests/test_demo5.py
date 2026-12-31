@@ -1,5 +1,6 @@
 """五專展示端點：只掛載 demo5 router，不需要 PocketBase。"""
 
+import base64
 import json
 import unittest
 from pathlib import Path
@@ -42,7 +43,10 @@ class Demo5Tests(unittest.TestCase):
             result = get("exam_results", exam=item["url"])
             self.assertEqual(result.status_code, 200)
             self.assertEqual(result.json()["data"]["exam_info"], item["name"])
+            encoded = base64.b64encode(item["url"].encode()).decode()
+            self.assertEqual(get("exam_results", exam=encoded).json(), result.json())
         self.assertEqual(get("exam_results", exam="100:1:1").status_code, 404)
+        self.assertEqual(get("exam_results", exam=base64.b64encode(b"100:1:1").decode()).status_code, 404)
 
     def test_grades_one_to_five(self):
         for grade in (1, 2, 3):

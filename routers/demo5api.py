@@ -1,5 +1,6 @@
 """五專展示用端點：固定回傳 demo/junior_college 的資料（三年級學生，五專可選一～五年級）。"""
 
+import base64
 import json
 from functools import lru_cache
 from pathlib import Path
@@ -31,6 +32,15 @@ def not_found(response, message):
     return {"code": 404, "message": message, "data": None}
 
 
+def decode_exam(exam):
+    """App 送出的 exam 為 base64；不是有效 base64 時視為原始值（例如 115:1:1）。"""
+    try:
+        # 查詢字串中未編碼的 + 會變成空白
+        return base64.b64decode(exam.replace(" ", "+"), validate=True).decode("utf-8")
+    except ValueError:
+        return exam
+
+
 @router.get("/merit_demerit", summary="展示獎懲紀錄")
 async def get_merit_demerit(school_name: str, _cookie: str = Depends(require_cookie_header)):
     return success(load("merit_demerit"))
@@ -53,9 +63,9 @@ async def get_exam_menu(school_name: str, _cookie: str = Depends(require_cookie_
 
 @router.get("/exam_results", summary="展示考試成績")
 async def get_exam_results(response: Response, school_name: str,
-                           exam: str = Query(..., description="exam_menu 回傳的 url 值，例如 115:1:1"),
+                           exam: str = Query(..., description="exam_menu 回傳的 url 值（例如 115:1:1），可為原始值或其 base64"),
                            _cookie: str = Depends(require_cookie_header)):
-    result = load("exam_results").get(exam)
+    result = load("exam_results").get(decode_exam(exam))
     return success(result) if result else not_found(response, "Exam results are not published or unavailable.")
 
 
