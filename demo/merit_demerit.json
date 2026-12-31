@@ -15,6 +15,38 @@
             "action": "嘉獎乙次",
             "date_revoked": null,
             "year": "1122"
+        },
+        {
+            "date_occurred": "2024/11/15",
+            "date_approved": "2024/11/20",
+            "reason": "參加校內專題製作競賽榮獲第二名",
+            "action": "小功乙次",
+            "date_revoked": null,
+            "year": "1131"
+        },
+        {
+            "date_occurred": "2025/04/18",
+            "date_approved": "2025/04/23",
+            "reason": "擔任圖書館志工服務滿二十小時",
+            "action": "嘉獎乙次",
+            "date_revoked": null,
+            "year": "1132"
+        },
+        {
+            "date_occurred": "2025/12/05",
+            "date_approved": "2025/12/10",
+            "reason": "代表學校參加全國技能競賽榮獲佳作",
+            "action": "小功貳次",
+            "date_revoked": null,
+            "year": "1141"
+        },
+        {
+            "date_occurred": "2026/10/16",
+            "date_approved": "2026/10/21",
+            "reason": "擔任實習工場安全股長認真負責",
+            "action": "嘉獎貳次",
+            "date_revoked": null,
+            "year": "1151"
         }
     ],
     [
@@ -25,6 +57,22 @@
             "action": "警告貳次",
             "date_revoked": null,
             "year": "1121"
+        },
+        {
+            "date_occurred": "2024/10/08",
+            "date_approved": "2024/10/14",
+            "reason": "上課期間未經許可離開教室",
+            "action": "警告乙次",
+            "date_revoked": "2025/01/10",
+            "year": "1131"
+        },
+        {
+            "date_occurred": "2026/11/03",
+            "date_approved": "2026/11/09",
+            "reason": "無故曠課經勸導未改善",
+            "action": "小過乙次",
+            "date_revoked": null,
+            "year": "1151"
         }
     ]
 ]

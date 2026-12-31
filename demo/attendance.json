@@ -47,5 +47,166 @@
         "weekday": "五",
         "period": "2",
         "cell": "公"
+    },
+    {
+        "academic_term": "上",
+        "date": "2026/9/10",
+        "weekday": "四",
+        "period": "1",
+        "cell": "曠"
+    },
+    {
+        "academic_term": "上",
+        "date": "2026/9/14",
+        "weekday": "一",
+        "period": "1",
+        "cell": "曠"
+    },
+    {
+        "academic_term": "上",
+        "date": "2026/9/15",
+        "weekday": "二",
+        "period": "1",
+        "cell": "曠"
+    },
+    {
+        "academic_term": "上",
+        "date": "2026/9/24",
+        "weekday": "四",
+        "period": "1",
+        "cell": "曠"
+    },
+    {
+        "academic_term": "上",
+        "date": "2026/10/6",
+        "weekday": "二",
+        "period": "1",
+        "cell": "曠"
+    },
+    {
+        "academic_term": "上",
+        "date": "2026/10/8",
+        "weekday": "四",
+        "period": "1",
+        "cell": "曠"
+    },
+    {
+        "academic_term": "上",
+        "date": "2026/10/16",
+        "weekday": "五",
+        "period": "1",
+        "cell": "事"
+    },
+    {
+        "academic_term": "上",
+        "date": "2026/10/19",
+        "weekday": "一",
+        "period": "1",
+        "cell": "曠"
+    },
+    {
+        "academic_term": "上",
+        "date": "2026/10/20",
+        "weekday": "二",
+        "period": "1",
+        "cell": "曠"
+    },
+    {
+        "academic_term": "上",
+        "date": "2026/10/22",
+        "weekday": "四",
+        "period": "5",
+        "cell": "病"
+    },
+    {
+        "academic_term": "上",
+        "date": "2026/10/22",
+        "weekday": "四",
+        "period": "6",
+        "cell": "病"
+    },
+    {
+        "academic_term": "上",
+        "date": "2026/10/27",
+        "weekday": "二",
+        "period": "2",
+        "cell": "曠"
+    },
+    {
+        "academic_term": "上",
+        "date": "2026/11/3",
+        "weekday": "二",
+        "period": "1",
+        "cell": "曠"
+    },
+    {
+        "academic_term": "上",
+        "date": "2026/11/5",
+        "weekday": "四",
+        "period": "1",
+        "cell": "曠"
+    },
+    {
+        "academic_term": "上",
+        "date": "2026/11/16",
+        "weekday": "一",
+        "period": "1",
+        "cell": "事"
+    },
+    {
+        "academic_term": "上",
+        "date": "2026/11/17",
+        "weekday": "二",
+        "period": "1",
+        "cell": "事"
+    },
+    {
+        "academic_term": "上",
+        "date": "2026/11/25",
+        "weekday": "三",
+        "period": "3",
+        "cell": "曠"
+    },
+    {
+        "academic_term": "上",
+        "date": "2026/11/27",
+        "weekday": "五",
+        "period": "2",
+        "cell": "公"
+    },
+    {
+        "academic_term": "上",
+        "date": "2026/11/27",
+        "weekday": "五",
+        "period": "3",
+        "cell": "公"
+    },
+    {
+        "academic_term": "上",
+        "date": "2026/12/3",
+        "weekday": "四",
+        "period": "1",
+        "cell": "曠"
+    },
+    {
+        "academic_term": "上",
+        "date": "2026/12/8",
+        "weekday": "二",
+        "period": "1",
+        "cell": "事"
+    },
+    {
+        "academic_term": "上",
+        "date": "2026/12/9",
+        "weekday": "三",
+        "period": "4",
+        "cell": "曠"
+    },
+    {
+        "academic_term": "上",
+        "date": "2026/12/14",
+        "weekday": "一",
+        "period": "1",
+        "cell": "遲"
     }
 ]
